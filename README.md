@@ -175,3 +175,8 @@ design, API contract, and how this prototype plugs into a real UMANG/DBT status 
 
 ---
 A student prototype for pensions and social benefits.
+
+---
+> Last updated: 9 Dec 2026
+> Status: Actively maintained.
+> Focus: Clean code & clear docs.
