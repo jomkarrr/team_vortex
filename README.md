@@ -178,5 +178,5 @@ A student prototype for pensions and social benefits.
 
 ---
 > Last updated: 9 Dec 2026
-> Status: Actively maintained.
+> Status: Open for improvements.
 > Focus: Clean code & clear docs.
